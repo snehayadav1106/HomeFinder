@@ -1,6 +1,6 @@
 // Paste your Google Apps Script Web App URL here (ends with /exec)
 const CONFIG = {
-  API: "https://script.google.com/macros/s/AKfycbyli4rp-G7t28LPIrSgaLDCVCZC6Bb4xdhy2VRK92kTQlO7o42GgEl3pGfCeOC2_kjz/exec",
+  API: "https://script.google.com/macros/s/AKfycbyBrUyEJ87PFgOjbxNb43bWZWPEeSnjEhjowdRNb4zHfJEFWep8_tARp-7QJSc9dDlx/exec",
   // Business WhatsApp number (country code + number, no + or spaces). Enquiries can be sent here.
   WHATSAPP: "9824681814",
   // Public email shown on the website (optional). Leave "" to hide it.
