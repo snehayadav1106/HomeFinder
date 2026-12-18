@@ -1,11 +1,11 @@
 // Paste your Google Apps Script Web App URL here (ends with /exec)
 const CONFIG = {
-  API: "PASTE_YOUR_WEB_APP_URL_HERE",
+  API: "https://script.google.com/macros/s/AKfycbyx-ekd750bfE0G49xLSOmtHACT2prAFiIIUJCVYOAOVoyongroQP6eLcKOKsF03u-L/exec",
   // Business WhatsApp number (country code + number, no + or spaces). Enquiries can be sent here.
-  WHATSAPP: "919023147312",
+  WHATSAPP: "9824681814",
   // Public email shown on the website (optional). Leave "" to hide it.
   // NOTE: the inbox that RECEIVES enquiry alerts is the EMAIL line at the top of Code.gs.
-  EMAIL: ""
+  EMAIL: "snehayadav1106@gmail.com"
 };
 const TYPES = [["Rental","Monthly rent homes"],["Semi Furnished","Ready with basics"],["Newly Furnished","Move in today"],["Reselling","Resale homes"],["New Property","Fresh projects"]];
 const AREAS = ["Gorwa","Alkapuri","Akota","Manjalpur","Vasna","Waghodia Road","Karelibaug","Fatehgunj","Sayajigunj"];
