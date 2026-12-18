@@ -2,10 +2,10 @@
 const CONFIG = {
   API: "https://script.google.com/macros/s/AKfycbypSljqarMA4xiw1BQl7UcMrEoXDVXgSz6OBvOrRE-U6B_srJSFcBvn4YRdrHVZ-dYp/exec",
   // Business WhatsApp number (country code + number, no + or spaces). Enquiries can be sent here.
-  WHATSAPP: "9824681814",
+  WHATSAPP: "9023147312",
   // Public email shown on the website (optional). Leave "" to hide it.
   // NOTE: the inbox that RECEIVES enquiry alerts is the EMAIL line at the top of Code.gs.
-  EMAIL: "snehayadav1106@gmail.com"
+  EMAIL: "priyankshah2231@gmail.com"
 };
 const TYPES = [["Rental","Monthly rent homes"],["Semi Furnished","Ready with basics"],["Newly Furnished","Move in today"],["Reselling","Resale homes"],["New Property","Fresh projects"]];
 const AREAS = ["Gorwa","Alkapuri","Akota","Manjalpur","Vasna","Waghodia Road","Karelibaug","Fatehgunj","Sayajigunj"];
