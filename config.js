@@ -5,7 +5,7 @@ const CONFIG = {
   WHATSAPP: "9023147312",
   // Public email shown on the website (optional). Leave "" to hide it.
   // NOTE: the inbox that RECEIVES enquiry alerts is the EMAIL line at the top of Code.gs.
-  EMAIL: "priyankshah2231@gmail.com"
+  EMAIL: "estate777.com@gmail.com"
 };
 const TYPES = [["Rental","Monthly rent homes"],["Semi Furnished","Ready with basics"],["Newly Furnished","Move in today"],["Reselling","Resale homes"],["New Property","Fresh projects"]];
 const AREAS = ["Gorwa","Alkapuri","Akota","Manjalpur","Vasna","Waghodia Road","Karelibaug","Fatehgunj","Sayajigunj"];
